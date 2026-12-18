@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>DUNS numarası sorgulama</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <p class="marka"><strong>DUNS</strong><span>.com.tr</span></p>
+    <h1>DUNS numaranızı sorgulayın</h1>
+    <p class="aciklama">Şirket bilgilerinizi girin. Sorgu ve sonuç duns.com.tr'de açılır.</p>
+  </header>
+  <form id="form" novalidate>
+    <div class="alan">
+      <label for="unvan">Tescilli tam unvan</label>
+      <input id="unvan" name="unvan" autocomplete="organization" maxlength="200" required aria-describedby="unvan-hata">
+      <p class="hata" id="unvan-hata" role="alert"></p>
+    </div>
+    <div class="ikili">
+      <div class="alan">
+        <label for="vkn">Vergi numarası</label>
+        <input id="vkn" name="vkn" inputmode="numeric" autocomplete="off" maxlength="11" required aria-describedby="vkn-hata">
+        <p class="hata" id="vkn-hata" role="alert"></p>
+      </div>
+      <div class="alan">
+        <label for="vergiDairesi">Vergi dairesi <span class="istege">(isteğe bağlı)</span></label>
+        <input id="vergiDairesi" name="vergiDairesi" autocomplete="off" maxlength="100">
+      </div>
+    </div>
+    <div class="ikili">
+      <div class="alan">
+        <label for="il">İl</label>
+        <select id="il" name="il" required aria-describedby="il-hata"><option value="">Seçin</option></select>
+        <p class="hata" id="il-hata" role="alert"></p>
+      </div>
+      <div class="alan">
+        <label for="firmaTuru">Firma türü</label>
+        <select id="firmaTuru" name="firmaTuru" required aria-describedby="firmaTuru-hata"><option value="">Seçin</option></select>
+        <p class="hata" id="firmaTuru-hata" role="alert"></p>
+      </div>
+    </div>
+    <div class="alan">
+      <label for="eposta">E-posta adresi</label>
+      <input id="eposta" name="eposta" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="eposta-hata">
+      <p class="hata" id="eposta-hata" role="alert"></p>
+    </div>
+    <div class="onay">
+      <input type="checkbox" id="onay" name="onay" required aria-describedby="onay-hata">
+      <label for="onay"><a href="https://duns.com.tr/kvkk" target="_blank" rel="noopener">Aydınlatma Metni</a>'ni okudum, bilgilendirildim.</label>
+    </div>
+    <p class="hata" id="onay-hata" role="alert"></p>
+    <p class="uyari" id="vkn-uyari" role="status" hidden>Vergi numarasının son hanesi tutmuyor. Lütfen numarayı kontrol edin; doğruysa yeniden basarak devam edebilirsiniz.</p>
+    <button type="submit">Sorgulamayı başlat</button>
+  </form>
+  <footer>
+    <p><strong>Bu eklenti hiçbir veriyi saklamaz ve hiçbir yere göndermez.</strong> Yazdıklarınız yalnız açılan duns.com.tr sayfasındaki forma aktarılır, sorgu orada başlar.</p>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
