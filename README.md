@@ -14,6 +14,10 @@ Chrome eklentisi. Herhangi bir sayfada bir şirket adını ya da vergi numarası
 - Hiçbir veriyi saklamaz, hiçbir sunucuya göndermez. Bilgiler açılan sayfanın adresindeki `#` parçasında taşınır, bu parça sunucuya gönderilmez.
 - Uzak kod kullanılmaz. Derleme adımı yoktur, depodaki dosyalar eklentinin kendisidir.
 
+## Kurulum
+
+[Chrome Web Mağazası'ndan ekleyin](https://chromewebstore.google.com/detail/pfibefnppakngocbmiogpibmpmoingkd).
+
 ## Elle kurulum
 
 1. Depoyu indirin.
